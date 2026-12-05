@@ -1,6 +1,6 @@
-# 用 ChatGPT 在 Mac 上安装 Logic Pro MCP
+# 一段提示词，把 Logic Pro 接入 ChatGPT
 
-用一段提示词，让 ChatGPT 帮你安装 Homebrew 版 Logic Pro MCP、注册桌面端插件，并验证它能否读到当前工程。插件名为 **Logic Pro**，服务器通过本机 **STDIO** 与 ChatGPT 桌面端通信。
+在 Mac 上把 **Logic Pro** 接入 ChatGPT 桌面端。在本地聊天里选中 `@Logic Pro`，就可以让 GPT 读取当前工程。下方的提示词涵盖 Homebrew 安装、STDIO 插件注册和首次只读测试。
 
 这套流程已在 Apple Silicon Mac、macOS 27.3、Logic Pro 13.0、LogicProMCP 3.20.2 上跑通。仓库提供 **1.0.1 版插件配置包**。整个流程使用 ChatGPT 桌面端和 Homebrew，无需另装 Codex CLI、部署服务器或开公网隧道。首次测试只读。
 
@@ -12,8 +12,10 @@
 请在这台 Mac 上安装并跑通 Logic Pro MCP，让我能在 ChatGPT 桌面端的
 本地聊天里选择 @Logic Pro，读取 Logic Pro 当前打开的工程。
 
-教程及插件配置包：
+教程仓库：
 https://github.com/YanQiufan/logic-pro-mcp-chatgpt
+插件配置包（ZIP 下载）：
+https://github.com/YanQiufan/logic-pro-mcp-chatgpt/raw/refs/heads/main/logic-pro-chatgpt.zip
 上游服务器：
 https://github.com/MongLong0214/logic-pro-mcp
 
