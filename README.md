@@ -1,5 +1,7 @@
 # 一段提示词，把 Logic Pro 接入 ChatGPT
 
+**简体中文** · [English](./README.en.md)
+
 在 Mac 上把 **Logic Pro** 接入 ChatGPT 桌面端。在本地聊天里选中 `@Logic Pro`，就可以让 GPT 读取当前工程。下方的提示词涵盖 Homebrew 安装、STDIO 插件注册和首次只读测试。
 
 这套流程已在 Apple Silicon Mac、macOS 27.3、Logic Pro 13.0、LogicProMCP 3.20.2 上跑通。仓库提供 **1.0.1 版插件配置包**。整个流程使用 ChatGPT 桌面端和 Homebrew，无需另装 Codex CLI、部署服务器或开公网隧道。首次测试只读。
